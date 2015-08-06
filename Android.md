@@ -4,7 +4,7 @@
 
 ## Setup:
 
-Add OpenAdAdapter.onStart(this); in activities onStart() and respectively onCreate, onPause, onResume, onStop, onBackPressed.
+Add `OpenAdAdapter.onStart(this);` in activities onStart() and respectively onCreate, onPause, onResume, onStop, onBackPressed.
 
 Call OpenAdAdapter.initFromUrl(this, url); at startup
 
