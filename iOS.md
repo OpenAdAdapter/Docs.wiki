@@ -6,18 +6,18 @@
 
 Add following frameworks:-
 
-`AdSupport.framework
-StoreKit.framework
-MessageUI.framework
-libxml2.2.dylib
-libz.dylib
-libsqlite3.0.dylib
-CoreTelephony.framework
-EventKit.framework
-EventKitUI.framework
-Security.framework
-Social.framework
-WebKit.framework`
+    AdSupport.framework
+    StoreKit.framework
+    MessageUI.framework
+    libxml2.2.dylib
+    libz.dylib
+    libsqlite3.0.dylib
+    CoreTelephony.framework
+    EventKit.framework
+    EventKitUI.framework
+    Security.framework
+    Social.framework
+    WebKit.framework
 
 Other Linker Flags: -ObjC
 
@@ -44,4 +44,3 @@ e.g.
 `hasReward` - Checks if reward is available
 
 `fetchReward` - Returns Reward object (amount, network, currency)
-
