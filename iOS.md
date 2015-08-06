@@ -25,7 +25,7 @@ Other Linker Flags: -ObjC
 Call startWithUrl method to initialize OpenAdAdapter. You must use your own json file.
 
 e.g.
-`[OpenAdAdapter startWithUrl:@"https://raw.githubusercontent.com/sample-data/oad1/master/ios-redir.json"];`
+    [OpenAdAdapter startWithUrl:@"https://raw.githubusercontent.com/sample-data/oad1/master/ios-redir.json"];
 
 ## Methods:
 
