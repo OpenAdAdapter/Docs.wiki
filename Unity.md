@@ -3,7 +3,7 @@
 
 ## Setup
 
-OpenAdAdapter is Unity's script/controler (MonoBehavior) and must be assigned to Empty object and rename that object OpenAdAdapter.
+OpenAdAdapter is Unity's script/controler (MonoBehavior) and must be assigned to Empty object, renamed to OpenAdAdapter.
 Canvas must be set in "Screen Space - Camera" render mode and Main camera must assigned to canvas.
 OpenAdAdapter object has Canvas property. Drag and drop UI canvas to OpenAdAdapter's canvas property.
 
