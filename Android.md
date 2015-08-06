@@ -1,14 +1,14 @@
-Android Documention
+# Android Documention
 
 **com.openadadapter.OpenAdAdapter** is class with a set of static methods. 
 
-Setup:
+## Setup:
 
 Add OpenAdAdapter.onStart(this); in activities onStart() and respectively onCreate, onPause, onResume, onStop, onBackPressed.
 
 Call OpenAdAdapter.initFromUrl(this, url); at startup
 
-Methods:
+## Methods:
 
 showTopBanner - Shows banner in the top
 
