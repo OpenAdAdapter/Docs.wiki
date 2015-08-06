@@ -26,10 +26,10 @@ Add following frameworks:-
 
 Other Linker Flags: -ObjC
 
-Next time you build for iOS select "Append". It will save changes made in Xcode project
+Next time you build for iOS select "Append". It will save changes made in Xcode project.
 
 
-OpenAdAdapter class has set of static and non-static methods. Static methods are similar to static methods on iOS and Android platforms and provide same functionality show/hide ads and check rewards. Non-static methods are added to be used with Unity3D UI in sample app.
+OpenAdAdapter class has set of static and non-static methods. Static methods are similar to static methods on iOS and Android platforms and provide same functionality show/hide ads and check rewards. Non-static methods are added to be used with Unity3D UI in a sample app. `Assets/OpenAdAdapter/OpenAdAdapterExample.unity`
 
 `ShowTopBanner` - Shows banner in the top
 
