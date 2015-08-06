@@ -1,6 +1,6 @@
 # Android Documention
 
-**com.openadadapter.OpenAdAdapter** is class with a set of static methods. 
+**`com.openadadapter.OpenAdAdapter`** is class with a set of static methods. 
 
 ## Setup:
 
