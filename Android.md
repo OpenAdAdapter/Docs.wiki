@@ -4,25 +4,25 @@
 
 ## Setup:
 
-Add `OpenAdAdapter.onStart(this);` in activities onStart() and respectively onCreate, onPause, onResume, onStop, onBackPressed.
+Add `OpenAdAdapter.onStart(this);` in activities `onStart()` and respectively `onCreate`, `onPause`, `onResume`, `onStop`, `onBackPressed`.
 
-Call OpenAdAdapter.initFromUrl(this, url); at startup
+Call `OpenAdAdapter.initFromUrl(this, url);` at startup
 
 ## Methods:
 
-showTopBanner - Shows banner in the top
+`showTopBanner` - Shows banner in the top
 
-showBottomBanner - Shows banner in the bottom
+`showBottomBanner` - Shows banner in the bottom
 
-hideBanner - Hides banner
+`hideBanner` - Hides banner
 
-showFullscreen - Shows fullscreen Ad
+`showFullscreen` - Shows fullscreen Ad
 
-showVideo - Shows video Ad
+`showVideo` - Shows video Ad
 
-showRewarded - Shows rewarded video Ad
+`showRewarded` - Shows rewarded video Ad
 
-hasReward - Checks if reward is available
+`hasReward` - Checks if reward is available
 
-fetchReward - Returns Reward object (amount, network, currency)
+`fetchReward` - Returns Reward object (amount, network, currency)
 
